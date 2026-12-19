@@ -8,7 +8,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/khalidt/Kencode/tests.yml?label=tests)](https://github.com/khalidt/Kencode/actions)
 [![GitHub stars](https://img.shields.io/github/stars/khalidt/Kencode)](https://github.com/khalidt/Kencode/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/khalidt/Kencode)](https://github.com/khalidt/Kencode/issues)
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Wiki](https://img.shields.io/badge/docs-wiki-blue)](https://github.com/khalidt/Kencode/wiki)
 
 # Kencode Approach: Accessible Programming Through Natural Language
