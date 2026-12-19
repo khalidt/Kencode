@@ -759,19 +759,8 @@ GENERAL RULE (regex):  ^(?:\d+\s+)?(?:\[(?:K|O|W|B)\]\s)*(?:\[(?:W|K)\])$
 ---
 
 ## License
-<p align="center">
-  <a href="https://github.com/khalidt/Kencode"><strong>Kencode</strong></a> © 2025 by 
-  <a href="https://github.com/khalidt/Kencode">Khalid Alkhaldi</a>  
-  is licensed under  
-  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
-</p>
+Kencode © 2025 Khalid Alkhaldi is licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
-<p align="center">
-  <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" width="20">
-  <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" width="20">
-  <img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" width="20">
-  <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" width="20">
-</p>
 
 ---
 ## Citation and Reference
